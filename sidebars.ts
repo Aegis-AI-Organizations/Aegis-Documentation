@@ -21,6 +21,7 @@ const sidebars: SidebarsConfig = {
       collapsed: false,
       items: [
         "Overview/introduction",
+        "Overview/reference-scenario",
         "Overview/system-architecture",
         "Overview/lifecycle",
         "Overview/digital-twin",
